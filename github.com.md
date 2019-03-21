@@ -34,9 +34,30 @@
 | percent_change | float | 
 | today's_return | float |
 | total_return | float | 
+| your_equity | float |
+| average_cost | float | 
+| ceo | string |
+| employees | integer | 
+| headquarters | string |
+| founded | integer | 
+| market_cap | string | 
+| p-e ratio | float |
+| average volume | string |
+| created_at | datetime | not null |
+| updated_at | datetime| not null |
+
 
 * index on name, symbol
 * symbol, unique: true
 
+## Transaction
 
+
+| Column name | Data Type    | Details                   |
+| :---        |    :----     |          ---              |
+| id          | integer      | not null, primary key     |
+| user_id    | integer       | not null, indexed | 
+|
+| created_at | datetime | not null |
+| updated_at | datetime| not null |
 
