@@ -20,4 +20,12 @@
 * user has many transactions
 
 
+## Assets
+
+| Column name | Data Type    | Details                   |
+| :---        |    :----     |          ---              |
+| id          | integer      | not null, primary key     |
+| name    | string       | not null, indexed | 
+| symbol       | string       | not null, indexed, unique |
+| description | string | 
 
