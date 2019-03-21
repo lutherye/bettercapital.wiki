@@ -28,4 +28,15 @@
 | name    | string       | not null, indexed | 
 | symbol       | string       | not null, indexed, unique |
 | description | string | 
+| shares | integer |
+| dividend_yield | float |
+| last_price | float |
+| percent_change | float | 
+| today's_return | float |
+| total_return | float | 
+
+* index on name, symbol
+* symbol, unique: true
+
+
 
