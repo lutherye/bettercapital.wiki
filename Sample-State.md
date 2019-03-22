@@ -1,15 +1,15 @@
-{
-    entities: {
-        users: { 
-               1: {
-                  id: 1,
-                  first_name: Tim,
-                  last_name: Keller,
-                  portfolio_value: 123,423,
-                  buying_power: 123,254
-                  },
-               2: {
-                  id: 2,
+<p> {
+    <p> entities: {
+        <p> users: { 
+               <p> 1: {
+                  <p> id: 1,
+                  <p> first_name: Tim,
+                  <p> last_name: Keller,
+                  <p> portfolio_value: 123,423,
+                  <p> buying_power: 123,254
+                  <p> },
+               <p> 2: {
+                  <p> id: 2,
                   first_name: Benjamin,
                   last_name: Button,
                   portfolio_value: 123,423,
