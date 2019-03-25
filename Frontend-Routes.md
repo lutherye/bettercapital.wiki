@@ -17,9 +17,10 @@ ________________________________
         * Chart
     * Watchlist
         * Chart
+    * /assets
+        * Chart
+        
 * /login
     * SessionForm
 * /signup
     * SessionForm
-* /assets
-    
