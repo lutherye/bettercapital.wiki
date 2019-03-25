@@ -32,18 +32,14 @@
 | shares | integer |
 | dividend_yield | float |
 | last_price | float |
-| percent_change | float | 
-| today's_return | float |
 | total_return | float | 
 | your_equity | float |
-| average_cost | float | 
 | ceo | string |
 | employees | integer | 
 | headquarters | string |
 | founded | integer | 
 | market_cap | string | 
 | p-e ratio | float |
-| average volume | string |
 | created_at | datetime | not null |
 | updated_at | datetime| not null |
 
@@ -63,7 +59,6 @@
 | transaction | string | not null |
 | shares | integer | not null |
 | asset_price | float | not null |
-| date | datetime | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime| not null |
 
