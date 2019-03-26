@@ -79,3 +79,5 @@
 * user_id references user
 * asset_id references asset
 * index on user_id, asset_id
+* watchlist has many users
+* watchlist has many assets
