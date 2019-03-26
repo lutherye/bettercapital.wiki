@@ -66,7 +66,7 @@
 * asset_id references asset
 * index on user_id, asset_id
 
-## WatchList
+## WatchList_Items
 
 | Column name | Data Type    | Details                   |
 | :---        |    :----     |          ---              |
