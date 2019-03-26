@@ -2,17 +2,17 @@
 * GET / StaticPagesController#root
 
 # API endpoints
-Users
+### Users
 * POST /api/users (sign up)
-Session 
+### Session 
 * POST /api/session (login)
 * DELETE /api/session (logout)
-Assets
+### Assets
 * GET /api/assets (returns search for all assets)
 * GET /api/assets/:symbol (returns specific searched asset)
-Transaction
+### Transaction
 * POST /api/assets/:symbol
 * DELETE /api/assets/:symbol
-Watchlist
+### Watchlist
 * POST /api/watchlist/:symb (adds specific asset to watchlist)
 * DELETE /api/watchlist/:symb (removes specific asset from watchlist)
